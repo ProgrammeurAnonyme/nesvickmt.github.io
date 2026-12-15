@@ -88,15 +88,14 @@
   /* Hero : portrait en profondeur, lueur qui suit la souris, poussière dorée en 3D */
   var scene = document.querySelector('[data-scene]');
   if (scene && !calme) {
-    var portrait = scene.querySelector('.hero-portrait img'), lueur = scene.querySelector('.hero-lueur');
+    var portrait = scene.querySelector('.hero-portrait img');
     var texte = scene.querySelector('.hero-texte'), toile = scene.querySelector('.hero-poussiere');
     var cx = 0, cy = 0, sx = 0, sy = 0, defil = 0;
     scene.addEventListener('pointermove', function (e) {
       var r = scene.getBoundingClientRect();
       cx = (e.clientX - r.left) / r.width - 0.5; cy = (e.clientY - r.top) / r.height - 0.5;
-      lueur.style.left = (72 + cx * 22) + '%'; lueur.style.top = (38 + cy * 30) + '%';
     });
-    scene.addEventListener('pointerleave', function () { cx = 0; cy = 0; lueur.style.left = ''; lueur.style.top = ''; });
+    scene.addEventListener('pointerleave', function () { cx = 0; cy = 0; });
     var ctx = toile.getContext('2d'), grains = [], W = 0, H = 0, dpr = 1;
     var taille = function () {
       dpr = Math.min(window.devicePixelRatio || 1, 2); W = scene.clientWidth; H = scene.clientHeight;
