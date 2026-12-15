@@ -108,6 +108,7 @@
     var texte = scene.querySelector('.hero-texte'), toile = scene.querySelector('.hero-poussiere');
     var cx = 0, cy = 0, sx = 0, sy = 0, defil = 0;
     scene.addEventListener('pointermove', function (e) {
+      if (e.pointerType !== 'mouse') return; // au doigt, on ne fait pas pivoter le portrait pendant le défilement
       var r = scene.getBoundingClientRect();
       cx = (e.clientX - r.left) / r.width - 0.5; cy = (e.clientY - r.top) / r.height - 0.5;
     });
@@ -128,12 +129,13 @@
       if (!visibleHero) return;
       sx += (cx - sx) * 0.06; sy += (cy - sy) * 0.06;
       defil = Math.min(1, window.scrollY / (H || 1));
+      var petit = W < 701;
       portrait.style.setProperty('--px', (sx * -26).toFixed(2) + 'px');
-      portrait.style.setProperty('--py', (sy * -16 + defil * 90).toFixed(2) + 'px');
+      portrait.style.setProperty('--py', (sy * -16 + defil * (petit ? 24 : 90)).toFixed(2) + 'px');
       portrait.style.setProperty('--ry', (sx * -7).toFixed(2) + 'deg');
       portrait.style.setProperty('--rx', (sy * 5).toFixed(2) + 'deg');
       portrait.style.setProperty('--ps', (1.04 + defil * 0.08).toFixed(3));
-      if (texte) texte.style.translate = (sx * 14).toFixed(2) + 'px ' + (sy * 10 - defil * 60).toFixed(2) + 'px';
+      if (texte && !petit) texte.style.translate = (sx * 14).toFixed(2) + 'px ' + (sy * 10 - defil * 60).toFixed(2) + 'px';
       ctx.clearRect(0, 0, W, H);
       for (var i = 0; i < grains.length; i++) {
         var g = grains[i];
