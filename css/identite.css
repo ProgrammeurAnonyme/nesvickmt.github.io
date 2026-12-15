@@ -1,0 +1,109 @@
+/*
+ * Identité Light of the World Travel Agency (décembre 2026)
+ * Charte : Ambre #FFAE01, Encre #1C1C25, Blanc. Police Montserrat.
+ * Règle : jamais de texte blanc sur l'Ambre (contraste 1,9:1) ; le texte posé sur l'Ambre est en Encre.
+ * Ce fichier se charge après style.css et surcharge les couleurs du modèle.
+ */
+:root {
+    --ambre: #FFAE01;
+    --encre: #1C1C25;
+    --ambre-profond: #8F5B00;
+    --ardoise: #5C5C6B;
+    --sable: #FFF4DA;
+    --brume: #F4F4F6;
+
+    --primary: var(--ambre);
+    --secondary: var(--ardoise);
+    --light: var(--brume);
+    --dark: var(--encre);
+    --bs-primary: var(--ambre);
+    --bs-dark: var(--encre);
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    color: var(--ardoise);
+}
+
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    color: var(--encre);
+}
+
+a { color: var(--ambre-profond); }
+a:hover { color: var(--encre); }
+
+/* Logo */
+.navbar-brand img.logo { height: 52px; width: auto; }
+.footer img.logo { width: 100%; max-width: 260px; height: auto; }
+@media (max-width: 575.98px) { .navbar-brand img.logo { height: 40px; } }
+
+/* Couleurs de fond */
+.bg-dark { background-color: var(--encre) !important; }
+.bg-light { background-color: var(--brume) !important; }
+.bg-primary { background-color: var(--ambre) !important; color: var(--encre); }
+.bg-primary .text-white,
+.bg-primary h1, .bg-primary h2, .bg-primary h3, .bg-primary h4, .bg-primary h5, .bg-primary h6,
+.bg-primary p, .bg-primary i { color: var(--encre) !important; }
+
+/* Texte « ambre » : lisible seulement sur fond sombre. Sur fond clair, Ambre profond. */
+.text-primary { color: var(--ambre-profond) !important; }
+.bg-dark .text-primary,
+.footer .text-primary,
+.carousel .text-primary,
+.page-header .text-primary,
+.facts-overlay .text-primary { color: var(--ambre) !important; }
+
+/* Boutons : Ambre avec texte Encre */
+.btn.btn-primary,
+.btn.btn-primary:focus {
+    background-color: var(--ambre);
+    border-color: var(--ambre);
+    color: var(--encre);
+    font-weight: 600;
+}
+.btn.btn-primary:hover,
+.btn.btn-primary:active {
+    background-color: #E69C00;
+    border-color: #E69C00;
+    color: var(--encre);
+}
+.btn.btn-outline-primary {
+    color: var(--ambre);
+    border-color: var(--ambre);
+}
+.btn.btn-outline-primary:hover {
+    background-color: var(--ambre);
+    border-color: var(--ambre);
+    color: var(--encre);
+}
+
+/* Navigation */
+.navbar .navbar-nav .nav-link { color: var(--ardoise); font-weight: 600; }
+.navbar .navbar-nav .nav-link:hover,
+.navbar .navbar-nav .nav-link.active { color: var(--encre); box-shadow: inset 0 -3px 0 var(--ambre); }
+@media (max-width: 991.98px) {
+    .navbar .navbar-nav .nav-link:hover,
+    .navbar .navbar-nav .nav-link.active { box-shadow: inset 3px 0 0 var(--ambre); padding-left: 10px; }
+}
+
+/* Survol des cartes de service : fond Ambre, donc texte Encre */
+.service-item:hover .service-text * { color: var(--encre) !important; }
+
+.testimonial-carousel .owl-nav .owl-prev:hover,
+.testimonial-carousel .owl-nav .owl-next:hover { color: var(--encre); }
+
+/* Pied de page */
+.footer { color: #B9B9C6; }
+.footer .btn.btn-link,
+.footer .btn.btn-link::before { color: #B9B9C6; }
+.footer .copyright a:hover { color: var(--ambre); }
+
+/* Champs de formulaire */
+.form-control:focus,
+.form-select:focus { border-color: var(--ambre); box-shadow: 0 0 0 .25rem rgba(255, 174, 1, .3); }
+
+.border-primary { border-color: var(--ambre) !important; }
+.back-to-top, .back-to-top:hover { color: var(--encre); }
