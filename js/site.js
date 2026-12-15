@@ -29,14 +29,109 @@
     });
   });
 
-  /* Apparition au défilement */
-  var vus = document.querySelectorAll('.apparait, .etapes');
+  /* Apparition au défilement : liée à la position, lente et fluide.
+     Chaque bloc suit le défilement (il monte du bas ou glisse depuis un côté)
+     avec un lissage qui donne une sensation d'inertie. */
+  var etapesObs = document.querySelectorAll('.etapes');
   if ('IntersectionObserver' in window && !calme) {
     var obs = new IntersectionObserver(function (entrees) {
       entrees.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('vu'); obs.unobserve(en.target); } });
     }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
-    vus.forEach(function (el) { obs.observe(el); });
-  } else vus.forEach(function (el) { el.classList.add('vu'); });
+    etapesObs.forEach(function (el) { obs.observe(el); });
+  } else etapesObs.forEach(function (el) { el.classList.add('vu'); });
+
+  var blocs = [].map.call(document.querySelectorAll('.apparait'), function (el) {
+    var sens = el.getAttribute('data-sens'), par = el.parentElement;
+    if (!sens && par && par.classList.contains('duo')) {
+      var premier = par.firstElementChild === el;
+      if (par.classList.contains('inverse')) premier = !premier;
+      sens = premier ? 'gauche' : 'droite';
+    }
+    var d = parseFloat(getComputedStyle(el).getPropertyValue('--d')) || 0;
+    var img = el.querySelector('.photo-cadre img, .photo img') || (el.classList.contains('photo-cadre') ? el.querySelector('img') : null);
+    return { el: el, sens: sens || 'bas', d: d, img: img, cur: 0, fin: -1 };
+  });
+  if (calme || !blocs.length) { doc.classList.add('sans-defile'); }
+  else {
+    var enCours = false;
+    var adoucir = function (t) { return 1 - Math.pow(1 - t, 3); };
+    var pas = function () {
+      var vh = window.innerHeight, mobile = window.innerWidth < 700, bouge = false;
+      blocs.forEach(function (b) {
+        var r = b.el.getBoundingClientRect();
+        // 0 quand le haut du bloc touche le bas de l'écran, 1 quand il est remonté de 45 % de l'écran
+        // près du bas de la page, on raccourcit la course pour que tout finisse par apparaître
+        var restant = doc.scrollHeight - vh - window.scrollY;
+        var course = Math.min(vh * 0.45, Math.max(40, vh - (r.top - restant)));
+        var k = Math.min(b.d * 1.6, 0.6);
+        var cible = ((vh - r.top) / course - k) / (1 - k);
+        cible = cible < 0 ? 0 : cible > 1 ? 1 : cible;
+        b.cur += (cible - b.cur) * 0.075;
+        if (Math.abs(cible - b.cur) < 0.001) b.cur = cible; else bouge = true;
+        if (b.cur === b.fin) return;
+        b.fin = b.cur;
+        var e = adoucir(b.cur), reste = 1 - e;
+        var dist = mobile ? 36 : 90, x = 0, y = 0;
+        if (b.sens === 'gauche') x = -dist; else if (b.sens === 'droite') x = dist; else y = mobile ? 50 : 80;
+        b.el.style.opacity = e.toFixed(3);
+        b.el.style.translate = (x * reste).toFixed(1) + 'px ' + (y * reste).toFixed(1) + 'px';
+        if (b.img) b.img.style.scale = (1 + 0.14 * reste).toFixed(3);
+      });
+      if (bouge) requestAnimationFrame(pas); else enCours = false;
+    };
+    var relancer = function () { if (!enCours) { enCours = true; requestAnimationFrame(pas); } };
+    window.addEventListener('scroll', relancer, { passive: true });
+    window.addEventListener('resize', relancer);
+    relancer();
+  }
+
+  /* Hero : portrait en profondeur, lueur qui suit la souris, poussière dorée en 3D */
+  var scene = document.querySelector('[data-scene]');
+  if (scene && !calme) {
+    var portrait = scene.querySelector('.hero-portrait img'), lueur = scene.querySelector('.hero-lueur');
+    var texte = scene.querySelector('.hero-texte'), toile = scene.querySelector('.hero-poussiere');
+    var cx = 0, cy = 0, sx = 0, sy = 0, defil = 0;
+    scene.addEventListener('pointermove', function (e) {
+      var r = scene.getBoundingClientRect();
+      cx = (e.clientX - r.left) / r.width - 0.5; cy = (e.clientY - r.top) / r.height - 0.5;
+      lueur.style.left = (72 + cx * 22) + '%'; lueur.style.top = (38 + cy * 30) + '%';
+    });
+    scene.addEventListener('pointerleave', function () { cx = 0; cy = 0; lueur.style.left = ''; lueur.style.top = ''; });
+    var ctx = toile.getContext('2d'), grains = [], W = 0, H = 0, dpr = 1;
+    var taille = function () {
+      dpr = Math.min(window.devicePixelRatio || 1, 2); W = scene.clientWidth; H = scene.clientHeight;
+      toile.width = W * dpr; toile.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      grains = [];
+      var n = Math.round(Math.min(90, W / 14));
+      for (var i = 0; i < n; i++) grains.push({ x: Math.random() * W, y: Math.random() * H, z: 0.2 + Math.random() * 0.8, v: 0.08 + Math.random() * 0.25, p: Math.random() * 6.28 });
+    };
+    taille(); window.addEventListener('resize', taille);
+    var visibleHero = true;
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { visibleHero = e[0].isIntersecting; }).observe(scene);
+    var boucle = function (t) {
+      requestAnimationFrame(boucle);
+      if (!visibleHero) return;
+      sx += (cx - sx) * 0.06; sy += (cy - sy) * 0.06;
+      defil = Math.min(1, window.scrollY / (H || 1));
+      portrait.style.setProperty('--px', (sx * -26).toFixed(2) + 'px');
+      portrait.style.setProperty('--py', (sy * -16 + defil * 90).toFixed(2) + 'px');
+      portrait.style.setProperty('--ry', (sx * -7).toFixed(2) + 'deg');
+      portrait.style.setProperty('--rx', (sy * 5).toFixed(2) + 'deg');
+      portrait.style.setProperty('--ps', (1.04 + defil * 0.08).toFixed(3));
+      if (texte) texte.style.translate = (sx * 14).toFixed(2) + 'px ' + (sy * 10 - defil * 60).toFixed(2) + 'px';
+      ctx.clearRect(0, 0, W, H);
+      for (var i = 0; i < grains.length; i++) {
+        var g = grains[i];
+        g.y -= g.v * g.z; g.p += 0.01;
+        if (g.y < -10) { g.y = H + 10; g.x = Math.random() * W; }
+        var x = g.x + Math.sin(g.p) * 8 * g.z + sx * -60 * g.z, y = g.y + sy * -40 * g.z - defil * 120 * g.z;
+        var a = (0.25 + 0.55 * g.z) * (0.6 + 0.4 * Math.sin(g.p * 3));
+        ctx.beginPath(); ctx.arc(x, y, 0.6 + g.z * 1.8, 0, 6.283);
+        ctx.fillStyle = 'rgba(255,174,1,' + a.toFixed(3) + ')'; ctx.fill();
+      }
+    };
+    requestAnimationFrame(boucle);
+  }
 
   /* Cartes en relief : inclinaison 3D qui suit la souris */
   if (!calme && window.matchMedia('(hover: hover)').matches) {

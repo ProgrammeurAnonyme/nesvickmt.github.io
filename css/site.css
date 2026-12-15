@@ -334,8 +334,8 @@ textarea { min-height: 140px; resize: vertical; }
 @keyframes pulse { from { transform: scale(1); opacity: .8; } to { transform: scale(1.6); opacity: 0; } }
 
 /* Animations d'apparition */
-.js .apparait { opacity: 0; transform: translateY(28px); transition: opacity .9s var(--ease), transform .9s var(--ease); transition-delay: var(--d, 0s); }
-.js .apparait.vu { opacity: 1; transform: none; }
+.js .apparait { opacity: 0; will-change: opacity, translate; }
+.js.sans-defile .apparait { opacity: 1; }
 .js .hero .entree { opacity: 0; transform: translateY(24px); animation: entree 1s var(--ease) forwards; animation-delay: var(--d, 0s); }
 @keyframes entree { to { opacity: 1; transform: none; } }
 
@@ -386,3 +386,33 @@ textarea { min-height: 140px; resize: vertical; }
 .sr-lien:focus { left: 8px; }
 .btn-encre { background: var(--encre); color: var(--blanc); }
 .btn-encre:hover { background: #000; color: var(--blanc); }
+
+/* ---- Hero « diplômée » : portrait fondu dans le fond, profondeur 3D ---- */
+.hero-scene { background: radial-gradient(120% 90% at 75% 40%, #23232E 0%, var(--encre) 60%); isolation: isolate; }
+.hero-scene .wrap { grid-template-columns: minmax(0, 1fr); min-height: min(92vh, 820px); }
+.hero-texte { max-width: 600px; position: relative; z-index: 3; }
+.hero-portrait { position: absolute; top: 0; right: 0; bottom: 0; width: min(54%, 760px); z-index: 1; pointer-events: none; perspective: 1200px; mix-blend-mode: lighten; }
+.hero-portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 60% 22%;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 34%), linear-gradient(0deg, transparent 0%, #000 22%);
+  -webkit-mask-composite: source-in; mask-image: linear-gradient(90deg, transparent 0%, #000 34%), linear-gradient(0deg, transparent 0%, #000 22%); mask-composite: intersect;
+  transform-origin: 60% 40%; transform: translate3d(var(--px, 0px), var(--py, 0px), 0) rotateY(var(--ry, 0deg)) rotateX(var(--rx, 0deg)) scale(var(--ps, 1.04));
+  opacity: 0; animation: portrait 1.8s var(--ease) .15s forwards; }
+@keyframes portrait { from { opacity: 0; filter: blur(8px); } to { opacity: 1; filter: none; } }
+.hero-lueur { position: absolute; z-index: 0; width: 620px; height: 620px; border-radius: 50%; left: var(--lx, 72%); top: var(--ly, 38%); transform: translate(-50%, -50%);
+  background: radial-gradient(closest-side, rgba(255, 174, 1, .24), rgba(255, 174, 1, .07) 55%, rgba(255, 174, 1, 0)); pointer-events: none; transition: left .9s var(--ease), top .9s var(--ease); }
+.hero-poussiere { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 2; pointer-events: none; }
+.hero-defiler { position: absolute; left: 50%; bottom: 26px; z-index: 3; width: 26px; height: 42px; border: 2px solid rgba(255,255,255,.35); border-radius: 14px; transform: translateX(-50%); }
+.hero-defiler span { position: absolute; left: 50%; top: 8px; width: 4px; height: 8px; margin-left: -2px; border-radius: 2px; background: var(--ambre); animation: molette 2s var(--ease) infinite; }
+@keyframes molette { 0% { opacity: 0; transform: translateY(0); } 30% { opacity: 1; } 100% { opacity: 0; transform: translateY(14px); } }
+.globe-section .duo { align-items: center; }
+.globe-section .choix { justify-content: flex-start; margin-top: 24px; }
+.globe-section .globe-fiche { margin-left: 0; }
+@media (max-width: 900px) {
+  .hero-scene .wrap { min-height: 0; padding-top: 300px; }
+  .hero-portrait { width: 100%; left: 0; height: 520px; bottom: auto; }
+  .hero-portrait img { object-position: 70% 15%; -webkit-mask-image: linear-gradient(0deg, transparent 8%, #000 60%); mask-image: linear-gradient(0deg, transparent 8%, #000 60%); }
+  .hero-lueur { width: 420px; height: 420px; left: 70%; top: 220px; }
+  .hero-defiler { display: none; }
+  .globe-section .choix { justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) { .hero-portrait img { animation: none; opacity: 1; } .hero-defiler span { animation: none; } }
