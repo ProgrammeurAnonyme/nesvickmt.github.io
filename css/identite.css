@@ -107,3 +107,6 @@ a:hover { color: var(--encre); }
 
 .border-primary { border-color: var(--ambre) !important; }
 .back-to-top, .back-to-top:hover { color: var(--encre); }
+
+/* Icône utilisée comme image d'illustration : marge pour ne pas rogner l'avion */
+img.img-fluid[src$="logo/icone.svg"] { padding: 12%; background: var(--brume); }
