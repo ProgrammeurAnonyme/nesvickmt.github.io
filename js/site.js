@@ -29,6 +29,22 @@
     });
   });
 
+  /* Mode clair / sombre (mémorisé sur l'appareil) */
+  var bascule = document.querySelector('.theme-bascule');
+  var majBascule = function () {
+    var sombre = doc.getAttribute('data-theme') === 'sombre';
+    if (bascule) { bascule.setAttribute('aria-pressed', sombre); bascule.setAttribute('aria-label', sombre ? 'Passer en mode clair' : 'Passer en mode sombre'); }
+  };
+  majBascule();
+  if (bascule) bascule.addEventListener('click', function () {
+    var sombre = doc.getAttribute('data-theme') !== 'sombre';
+    doc.classList.add('transition-theme');
+    if (sombre) doc.setAttribute('data-theme', 'sombre'); else doc.removeAttribute('data-theme');
+    try { localStorage.setItem('theme', sombre ? 'sombre' : 'clair'); } catch (e) {}
+    majBascule();
+    setTimeout(function () { doc.classList.remove('transition-theme'); }, 600);
+  });
+
   /* Apparition au défilement : liée à la position, lente et fluide.
      Chaque bloc suit le défilement (il monte du bas ou glisse depuis un côté)
      avec un lissage qui donne une sensation d'inertie. */
