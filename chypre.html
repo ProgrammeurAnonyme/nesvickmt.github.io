@@ -1,463 +1,115 @@
-﻿<!DOCTYPE html>
-<html lang="en">
-
+<!DOCTYPE html>
+<html lang="fr" data-theme="sombre">
 <head>
-    <meta charset="utf-8">
-    <title>LW - AGENCY TRAVEL</title>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <meta content="" name="keywords">
-    <meta content="" name="description">
-
-    <!-- Favicon -->
-    <link href="img/favicon.ico" rel="icon">
-
-
-    <!-- Google Web Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
-
-    <!-- Icon Font Stylesheet -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
-
-    <!-- Libraries Stylesheet -->
-    <link href="lib/animate/animate.min.css" rel="stylesheet">
-    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
-
-    <!-- Customized Bootstrap Stylesheet -->
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Template Stylesheet -->
-    <link href="css/style.css" rel="stylesheet">
+<meta charset="utf-8">
+<script>try{if(localStorage.getItem("theme")==="clair")document.documentElement.removeAttribute("data-theme")}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Étudier à Chypre · Light of the World Travel Agency</title>
+<meta name="description" content="Étudier à Chypre avec Light of the World : 2 500 USD d’accompagnement, jusqu’à 4 semaines de démarches, accueil à l’arrivée.">
+<meta property="og:title" content="Étudier à Chypre · Light of the World Travel Agency">
+<meta property="og:description" content="Étudier à Chypre avec Light of the World : 2 500 USD d’accompagnement, jusqu’à 4 semaines de démarches, accueil à l’arrivée.">
+<meta property="og:image" content="img/logo/apple-touch-icon.png">
+<meta name="theme-color" content="#1C1C25">
+<link rel="icon" href="img/logo/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/logo/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
 </head>
-
 <body>
-    <!-- Spinner Start -->
-    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
-        <div class="spinner-grow text-primary" role="status"></div>
+<a class="sr-lien" href="#contenu">Aller au contenu</a>
+<header class="entete">
+ <div class="wrap">
+  <a class="marque" href="index.html" aria-label="Accueil Light of the World Travel Agency"><img class="logo-clair" src="img/logo/logo-horizontal.svg" alt="Light of the World Travel Agency" width="265" height="46"><img class="logo-sombre" src="img/logo/logo-horizontal-negatif.svg" alt="" width="265" height="46"></a>
+  <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  <nav class="nav" id="nav" aria-label="Navigation principale">
+   <a href="index.html">Accueil</a>
+   <div class="deroulant">
+    <button type="button" aria-expanded="false" aria-current="page">Destinations <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+    <div class="sous-menu">
+     <a href="USA.HTML">États-Unis <small>6 semaines</small></a><a href="canada.html">Canada <small>3 mois</small></a><a href="chypre.html">Chypre <small>4 semaines</small></a>
     </div>
-    <!-- Spinner End -->
-    <!-- Topbar Start -->
-    <div class="container-fluid bg-light p-0">
-        <div class="row gx-0 d-none d-lg-flex">
-            <div class="col-lg-7 px-5 text-start">
-                <div class="h-100 d-inline-flex align-items-center border-start border-end px-3">
-                    <small class="fa fa-phone-alt me-2"></small>
-                    <small href="https://wa.me/13123400980?text=Bonjour%20j'aimerais%20me%20renseigner%20sur%20les%20services%20de%20l'agence%20Light%20Of%20the%20world">+1 312 340-0980</small>
-                </div>
-                <div class="h-100 d-inline-flex align-items-center border-end px-3">
-                    <small class="far fa-envelope-open me-2"></small>
-                    <small>info@example.com</small>
-                </div>
-                <div class="h-100 d-inline-flex align-items-center border-end px-3">
-                    <small class="far fa-clock me-2"></small>
-                    <small>Lun - Sam : 09 H - 17 H</small>
-                </div>
-            </div>
-            <div class="col-lg-5 px-5 text-end">
-                <div class="h-100 d-inline-flex align-items-center">
-                    <a class="btn btn-square border-end border-start" href="https://mobile.facebook.com/profile.php?id=100076181744476&refsrc=deprecated&_rdr"><i class="fab fa-facebook-f"></i></a>
-                    <a class="btn btn-square border-end" href="https://wa.me/13123400980?text=Bonjour%20j'aimerais%20me%20renseigner%20sur%20les%20services%20de%20l'agence%20Light%20Of%20the%20world"><i class="fab fa-whatsapp"></i></a>
-                    <a class="btn btn-square border-end" href=""><i class="fab fa-linkedin-in"></i></a>
-                    <a class="btn btn-square border-end" href="https://www.instagram.com/lightoftheworldagency/"><i class="fab fa-instagram"></i></a>
-                </div>
-            </div>
-        </div>
+   </div>
+   <a href="service.html">Services</a>
+   <a href="about.html">L’agence</a>
+   <a href="contact.html">Contact</a>
+   <a class="btn btn-ambre" href="https://wa.me/13123400980?text=Bonjour%20Light%20of%20the%20World%2C%20j%E2%80%99aimerais%20parler%20de%20mon%20projet%20d%E2%80%99%C3%A9tudes%20%C3%A0%20l%E2%80%99%C3%A9tranger." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.6-4.3a8.5 8.5 0 1 1 15.4-4.6z"/><path d="M9 8.6c.2-.5.5-.6.8-.6h.6c.2 0 .4.1.5.4l.7 1.7c.1.3 0 .5-.1.7l-.5.6c-.1.2-.2.4 0 .6.4.8 1.6 2 2.5 2.4.2.1.4.1.6-.1l.6-.7c.2-.2.4-.2.6-.1l1.6.8c.3.1.4.3.4.5 0 .6-.3 1.4-.9 1.7-.7.4-1.6.5-3.3-.2-2-.9-3.5-2.6-4.1-3.8-.6-1.2-.4-2.3 0-2.8z"/></svg> Parler à un conseiller</a>
+  </nav>
+  <button class="theme-bascule" type="button" aria-label="Passer en mode sombre" aria-pressed="false"><svg class="soleil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="lune" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></button>
+ </div>
+</header>
+<main id="contenu">
+
+<section class="page-hero">
+ <div class="fond"><img src="img/chypre.jpg" alt=""></div>
+ <div class="wrap">
+  <div class="fil"><a href="index.html">Accueil</a> / <a href="index.html#destinations">Destinations</a> / Chypre</div>
+  <span class="surtitre">Destination</span>
+  <h1>Étudier à Chypre</h1>
+  <p class="intro">Chypre offre des études en anglais dans un cadre méditerranéen, avec des démarches plus courtes. Nous vous aidons à être admis, à demander une bourse et à obtenir votre visa.</p>
+  <div class="actions" style="margin-top:28px"><a class="btn btn-ambre" href="https://wa.me/13123400980?text=Bonjour%20Light%20of%20the%20World%2C%20j%E2%80%99aimerais%20parler%20de%20mon%20projet%20d%E2%80%99%C3%A9tudes%20%C3%A0%20l%E2%80%99%C3%A9tranger." target="_blank" rel="noopener">Démarrer mon dossier <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-ligne" href="#etapes">Voir les étapes</a></div>
+ </div>
+</section>
+<div class="wrap"><div class="chiffres apparait">
+ <div><small>Accompagnement complet</small><b>2 500 USD</b><span>payable en 2 tranches</span></div>
+ <div><small>Durée maximale des démarches</small><b>4 semaines</b><span>dossier complet</span></div>
+ <div><small>Suivi</small><b>Personnalisé</b><span>du premier échange à l’arrivée</span></div>
+</div></div>
+
+<section class="section" id="etapes"><div class="wrap">
+ <div class="tete apparait"><div><span class="surtitre">Le parcours</span><h2>Les quatre étapes de votre dossier</h2></div></div>
+ <div class="etapes"><span class="progres"></span><div class="etape"><div class="num">01</div><h3>Ouverture du dossier</h3><p>Vous versez la première tranche, nous signons le contrat et nous rassemblons avec vous les documents demandés.</p><span class=montant>2 000 USD</span></div><div class="etape"><div class="num">02</div><h3>Admission et bourse</h3><p>Nous vous inscrivons dans une université chypriote et nous déposons votre demande de bourse d’études.</p></div><div class="etape"><div class="num">03</div><h3>Demande de visa</h3><p>Nous présentons votre dossier aux autorités consulaires et vous versez le solde.</p><span class=montant>500 USD</span></div><div class="etape"><div class="num">04</div><h3>Accueil à Chypre</h3><p>Une fois le visa obtenu, nous vous accueillons à Chypre et nous vous aidons à vous installer.</p></div></div>
+</div></section>
+
+<section class="section encre"><div class="wrap duo">
+ <div class="apparait"><span class="surtitre">Simulateur</span><h2>Où en serez-vous de vos paiements ?</h2><p>Choisissez une étape pour voir ce que vous aurez déjà versé et ce qu’il restera à payer. Les frais de scolarité, de visa et le billet d’avion ne sont pas compris.</p></div>
+ <div class="simulateur apparait" style="--d:.1s" data-simulateur data-total="2500">
+  <h3>Étudier à Chypre · 2 500 USD</h3>
+  <div class="sim-choix"><button type="button" data-etape="0" data-paye="2000" data-texte="Ouverture du dossier : Vous versez la première tranche, nous signons le contrat et nous rassemblons avec vous les documents demandés." aria-pressed="false">01 · Ouverture du dossier</button><button type="button" data-etape="1" data-paye="2000" data-texte="Admission et bourse : Nous vous inscrivons dans une université chypriote et nous déposons votre demande de bourse d’études." aria-pressed="false">02 · Admission et bourse</button><button type="button" data-etape="2" data-paye="2500" data-texte="Demande de visa : Nous présentons votre dossier aux autorités consulaires et vous versez le solde." aria-pressed="false">03 · Demande de visa</button><button type="button" data-etape="3" data-paye="2500" data-texte="Accueil à Chypre : Une fois le visa obtenu, nous vous accueillons à Chypre et nous vous aidons à vous installer." aria-pressed="false">04 · Accueil à Chypre</button></div>
+  <div class="sim-barre"><span></span></div>
+  <div class="sim-montants"><div><small>Déjà versé</small><b data-sim-paye>0 USD</b></div><div style="text-align:right"><small>Reste à verser</small><b data-sim-reste>2 500 USD</b></div></div>
+  <p class="sim-texte" data-sim-texte></p>
+ </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+ <div class="tete apparait"><div><span class="surtitre">Les documents</span><h2>Ce qu’il faut préparer</h2><p class="intro">Rassemblez ces pièces avant le premier rendez-vous : nous gagnerons du temps.</p></div></div>
+ <div class="docs">
+  <div class="carte apparait"><h3><span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/></svg></span>À présenter</h3><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Passeport valide</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Relevé bancaire</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Bulletins scolaires</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Diplôme d’État</li></ul></div>
+  <div class="carte apparait" style="--d:.1s"><h3><span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></span>À obtenir pendant la démarche</h3><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Lettre d’admission de l’université</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Réponse à la demande de bourse</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Visa d’études</li></ul><p class="note">Les universités chypriotes accordent des réductions de frais de scolarité, qui peuvent aller de 50 à 75 % selon l’établissement et le dossier. Nous vous aidons à les demander ; leur montant n’est pas garanti.</p></div>
+ </div>
+</div></section>
+
+<section class="section brume"><div class="wrap">
+ <div class="tete apparait"><div><span class="surtitre">Autres destinations</span><h2>Vous hésitez encore ?</h2></div></div>
+ <div class="grille g2"><a class="destination apparait" href="USA.HTML" data-relief><div class="photo"><img src="img/usa.jpg" alt="" loading="lazy"><span class="badge">États-Unis</span></div><div class="corps"><h3>Étudier aux États-Unis</h3><dl><dt>Accompagnement</dt><dd>4 000 USD</dd><dt>Durée maximale</dt><dd>6 semaines</dd></dl><span class="lien">Découvrir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a><a class="destination apparait" href="canada.html" data-relief><div class="photo"><img src="img/canada6.jpg" alt="" loading="lazy"><span class="badge">Canada</span></div><div class="corps"><h3>Étudier au Canada</h3><dl><dt>Accompagnement</dt><dd>3 900 USD</dd><dt>Durée maximale</dt><dd>3 mois</dd></dl><span class="lien">Découvrir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a></div>
+</div></section>
+<section class="section"><div class="wrap"><div class="cta apparait">
+ <div><h2>Prêt à étudier à Chypre ?</h2><p>Vous avez une destination en tête ou vous voulez savoir par où commencer ? Un conseiller vous répond et vous remet votre feuille de route après le premier échange.</p></div>
+ <div class="actions"><a class="btn btn-encre" href="https://wa.me/13123400980?text=Bonjour%20Light%20of%20the%20World%2C%20j%E2%80%99aimerais%20parler%20de%20mon%20projet%20d%E2%80%99%C3%A9tudes%20%C3%A0%20l%E2%80%99%C3%A9tranger." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.6-4.3a8.5 8.5 0 1 1 15.4-4.6z"/><path d="M9 8.6c.2-.5.5-.6.8-.6h.6c.2 0 .4.1.5.4l.7 1.7c.1.3 0 .5-.1.7l-.5.6c-.1.2-.2.4 0 .6.4.8 1.6 2 2.5 2.4.2.1.4.1.6-.1l.6-.7c.2-.2.4-.2.6-.1l1.6.8c.3.1.4.3.4.5 0 .6-.3 1.4-.9 1.7-.7.4-1.6.5-3.3-.2-2-.9-3.5-2.6-4.1-3.8-.6-1.2-.4-2.3 0-2.8z"/></svg> Écrire sur WhatsApp</a><a class="btn btn-ligne" href="contact.html">Nous rendre visite</a></div>
+</div></div></section>
+</main>
+<footer class="pied">
+ <div class="wrap">
+  <div class="grille-pied">
+   <div>
+    <img class="logo" src="img/logo/logo-horizontal-negatif.svg" alt="Light of the World Travel Agency" width="250" height="44">
+    <p>Depuis Lubumbashi, nous accompagnons les étudiants dans leur projet d’études à l’étranger et leur visa d’études, étape par étape.</p>
+    <div class="reseaux">
+     <a href="https://www.instagram.com/lightoftheworldagency/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+     <a href="https://www.facebook.com/profile.php?id=100076181744476" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a>
+     <a href="https://wa.me/13123400980?text=Bonjour%20Light%20of%20the%20World%2C%20j%E2%80%99aimerais%20parler%20de%20mon%20projet%20d%E2%80%99%C3%A9tudes%20%C3%A0%20l%E2%80%99%C3%A9tranger." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.6-4.3a8.5 8.5 0 1 1 15.4-4.6z"/><path d="M9 8.6c.2-.5.5-.6.8-.6h.6c.2 0 .4.1.5.4l.7 1.7c.1.3 0 .5-.1.7l-.5.6c-.1.2-.2.4 0 .6.4.8 1.6 2 2.5 2.4.2.1.4.1.6-.1l.6-.7c.2-.2.4-.2.6-.1l1.6.8c.3.1.4.3.4.5 0 .6-.3 1.4-.9 1.7-.7.4-1.6.5-3.3-.2-2-.9-3.5-2.6-4.1-3.8-.6-1.2-.4-2.3 0-2.8z"/></svg></a>
     </div>
-    <!-- Topbar End -->
-    <!-- Navbar Start -->
-    <nav class="navbar navbar-expand-lg bg-white navbar-light sticky-top px-4 px-lg-5 py-lg-0">
-        <a href="index.html" class="navbar-brand d-flex align-items-center">
-            <h1 class="m-10">
-                <svg xmlns="http://www.w3.org/2000/svg" width="25" height="45" fill="currentColor" class="bi bi-airplane-engines" viewBox="0 0 16 20">
-                    <path d="M8 0c-.787 0-1.292.592-1.572 1.151A4.347 4.347 0 0 0 6 3v3.691l-2 1V7.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.191l-1.17.585A1.5 1.5 0 0 0 0 10.618V12a.5.5 0 0 0 .582.493l1.631-.272.313.937a.5.5 0 0 0 .948 0l.405-1.214 2.21-.369.375 2.253-1.318 1.318A.5.5 0 0 0 5.5 16h5a.5.5 0 0 0 .354-.854l-1.318-1.318.375-2.253 2.21.369.405 1.214a.5.5 0 0 0 .948 0l.313-.937 1.63.272A.5.5 0 0 0 16 12v-1.382a1.5 1.5 0 0 0-.83-1.342L14 8.691V7.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v.191l-2-1V3c0-.568-.14-1.271-.428-1.849C9.292.591 8.787 0 8 0ZM7 3c0-.432.11-.979.322-1.401C7.542 1.159 7.787 1 8 1c.213 0 .458.158.678.599C8.889 2.02 9 2.569 9 3v4a.5.5 0 0 0 .276.447l5.448 2.724a.5.5 0 0 1 .276.447v.792l-5.418-.903a.5.5 0 0 0-.575.41l-.5 3a.5.5 0 0 0 .14.437l.646.646H6.707l.647-.646a.5.5 0 0 0 .14-.436l-.5-3a.5.5 0 0 0-.576-.411L1 11.41v-.792a.5.5 0 0 1 .276-.447l5.448-2.724A.5.5 0 0 0 7 7V3Z" />
-                </svg></i>   ÉTUDIER EN <font color="#ffae00">CHYPRE</font></p>
-            </h1>
-        </a>
-        <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarCollapse">
-            <div class="navbar-nav ms-auto py-3 py-lg-0">
-                <a href="index.html" class="nav-item nav-link ">Acceuil</a>
-
-                <a href="service.html" class="nav-item nav-link  ">Nos Services</a>
-                <a href="service.html" class="nav-item nav-link active ">CHYPRE</a>
-                <a href="about.html" class="nav-item nav-link ">Apropos de Nous</a>
-                <a href="contact.html" class="nav-item nav-link">Contactez Nous</a>
-                <!-- <div class="nav-item dropdown">
-                <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
-                <div class="dropdown-menu bg-light m-0">
-                    <a href="feature.html" class="dropdown-item">Features</a>
-                    <a href="appointment.html" class="dropdown-item">Appointment</a>
-                    <a href="team.html" class="dropdown-item">Our Team</a>
-                    <a href="testimonial.html" class="dropdown-item">Temoignage</a>
-                    <a href="404.html" class="dropdown-item">404 Page</a>
-                </div>-
-                      </div>-->
-
-            </div>
-        </div>
-    </nav>
-    <!-- Navbar End -->
-    <!-- About Start -->
-    <div class="container-xxl py-5">
-        <div class="container">
-            <div class="row g-5">
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
-                    <div class="position-relative overflow-hidden ps-5 pt-5 h-100" style="min-height: 400px;">
-                        <img class="position-absolute w-100 h-100" src="img/chypre1.jpg" alt="" style="object-fit: cover;">
-                        <div class="position-absolute top-0 start-0 bg-white pe-3 pb-3" style="width: 110px; height: 110px;">
-                            <div class="d-flex flex-column justify-content-center text-center bg-primary h-100 p-3">
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
-                    <div class="h-100">
-                        <div class="border-start border-5 border-primary ps-4 mb-5">
-                            <h6 class="text-body text-uppercase mb-2">LE FRAIS TOTAL POUR LA CHYPRE  REVIENT A</h6>
-                            <h1 class="display-6 mb-0">2500 USD</h1>
-                            <p class="text-body text-uppercase mb-2">DÉCOUVREZ UNE OPPORTUNITÉ D'ÉDUCATION SANS PAREILLE AVEC NOS SERVICES D'ASSISTANCE POUR L'OBTENTION DE VISAS D'ÉTUDES EN CHYPRE, ACCOMPAGNÉS DE BOURSES D'ÉTUDES ALLANT DE 50 À 75 %</p>
-                            <p class="text-body text-uppercase mb-2">EN CHOISISSANT NOS SERVICES, VOUS BÉNÉFICIEREZ D'UNE ASSISTANCE PERSONNALISÉE À CHAQUE ÉTAPE DU PROCESSUS. NOUS VOUS AIDERONS À CONSTITUER VOTRE DOSSIER DE CANDIDATURE, À PRÉPARER LES DOCUMENTS REQUIS, À NAVIGUER DANS LES FORMALITÉS ADMINISTRATIVES ET À VOUS PRÉPARER AUX ENTRETIENS CONSULAIRES. NOUS METTONS UN POINT D'HONNEUR À FOURNIR UN ACCOMPAGNEMENT COMPLET ET PROFESSIONNEL, AFIN DE MAXIMISER VOS CHANCES D'OBTENIR LE PRÉCIEUX VISA D'ÉTUDES</p>
-
-                            <p class="mb-4">NOUS COMPRENONS L'IMPORTANCE D'UNE ÉDUCATION INTERNATIONALE POUR VOTRE AVENIR. C'EST POURQUOI NOUS METTONS À VOTRE DISPOSITION NOTRE EXPERTISE ET NOTRE RÉSEAU DE PARTENAIRES AFIN DE VOUS GUIDER TOUT AU LONG DU PROCESSUS D'OBTENTION DU VISA D'ÉTUDES EN CHYPRE. NOUS AVONS AIDÉ DE NOMBREUX ÉTUDIANTS À RÉALISER LEUR PROJET D'ÉTUDES À L'ÉTRANGER, ET NOUS SOMMES DÉTERMINÉS À VOUS OFFRIR UNE EXPÉRIENCE SIMILAIRE, VOIRE MEILLEURE.</p>
-
-
-                        </div>
-
-                        <div class="border-top mt-4 pt-4">
-                            
-                            <div class="row g-4">
-                                <div class="col-sm-4 d-flex wow fadeIn" data-wow-delay="0.1s">
-                                    <i class="fa fa-check fa-2x text-primary flex-shrink-0 me-3"></i>
-                                    <h6 class="mb-0">LA DURÉE MAXIMALE EST DE 3 SEMAINES </h6>
-                                </div>
-                                <div class="col-sm-4 d-flex wow fadeIn" data-wow-delay="0.1s">
-                                    <i class="fa fa-check fa-2x text-primary flex-shrink-0 me-3"></i>
-                                    <h6 class="mb-0">UNE ASSISTANCE ET SUIVIE PERSONNALISÉ </h6>
-                                </div>
-                                <div class="col-sm-4 d-flex wow fadeIn" data-wow-delay="0.1s">
-                                    <i class="fa fa-check fa-2x text-primary flex-shrink-0 me-3"></i>
-                                    <h6 class="mb-0">UN ENVIRONNEMENT PROFESSIONNEL </h6>
-                                </div>
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- About End -->
-    <!-- Facts Start -->
-    <div class="container-fluid my-5 p-0">
-        <div class="row g-0">
-            <div class="col-xl-3 col-sm-6 wow fadeIn" data-wow-delay="0.1s">
-                <div class="position-relative">
-                    <img class="img-fluid w-100" src="img/fact-1.jpg" alt="">
-                    <div class="facts-overlay">
-                        <h1 class="display-1">01</h1>
-                        <h4 class="text-white mb-3">la 1er tranche de 2000 USD</h4>
-                        <p class="text-white">au depot de cette somme nous vous remetons votre contrat et intitions le processus qui consiste en la collecte de documents recquis </p>
-
-                    </div>
-                </div>
-            </div>
-            <div class="col-xl-3 col-sm-6 wow fadeIn" data-wow-delay="0.3s">
-                <div class="position-relative">
-                    <img class="img-fluid w-100" src="img/leg.jpg" alt="">
-                    <div class="facts-overlay">
-                        <h1 class="display-1">02</h1>
-                        <h4 class="text-white mb-3">Admission dans une université</h4>
-                        <p class="text-white">cette étape consiste à l'inscription dans une université, ainsi à la demande d'une  bourse d'études </p>
-
-                    </div>
-                </div>
-            </div>
-            <div class="col-xl-3 col-sm-6 wow fadeIn" data-wow-delay="0.5s">
-                <div class="position-relative">
-                    <img class="img-fluid w-100" src="img/chypre3.jpg" alt="">
-                    <div class="facts-overlay">
-                        <h1 class="display-1">03</h1>
-                        <h4 class="text-white mb-3">Demande de Visa</h4>
-                        <p class="text-white">cette étape consiste à la présenation des documents récquis par les autorités consulaires en vue d'obtenir le visa</p>
-
-                    </div>
-                </div>
-            </div>
-            <div class="col-xl-3 col-sm-6 wow fadeIn" data-wow-delay="0.7s">
-                <div class="position-relative">
-                    <img class="img-fluid w-100" src="img/fact-4.jpg" alt="">
-                    <div class="facts-overlay">
-                        <h1 class="display-1">04</h1>
-                        <h4 class="text-white mb-3">Acceuil en République de Chypre</h4>
-                        <p class="text-white">Après la réception de votre visa et voyage ; nous vous accueillons en chypre et nous vous aidons dans introduction du le milieu d'études chypriote</p>
-                        
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Facts End -->
-    <!-- Features Start -->
-    <div class="container-xxl py-5">
-        <div class="container">
-            <div class="row g-5">
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
-                    <div class="border-start border-5 border-primary ps-4 mb-5">
-                        <h6 class="text-body text-uppercase mb-2">Plus de detail </h6>
-                        <h1 class="display-6 mb-0">OBTEZ POUR DES BOURSES ALLANT JUSQU'À 75%</h1>
-                    </div>
-                    <p class="breadcrumb-item fs-5 text-dark">L'UN DES AVANTAGES MAJEURS DE LA CHYPRE EST NOTRE CAPACITÉ À SÉCURISER DES BOURSES D'ÉTUDES SUBSTANTIELLES, ALLANT DE 50 À 75 %. CES BOURSES SONT CONÇUES POUR ALLÉGER LE FARDEAU FINANCIER DE VOS ÉTUDES, VOUS PERMETTANT AINSI DE VOUS CONCENTRER PLEINEMENT SUR VOTRE APPRENTISSAGE ET VOTRE DÉVELOPPEMENT PERSONNEL. NOUS TRAVAILLONS EN ÉTROITE COLLABORATION AVEC DES ÉTABLISSEMENTS D'ENSEIGNEMENT CHYPRIOTES RENOMMÉS, QUI RECONNAISSENT LA VALEUR DES ÉTUDIANTS INTERNATIONAUX ET SOUHAITENT LES SOUTENIR DANS LEUR PARCOURS ÉDUCATIF</p>
-                    <div class="row gy-5 gx-4">
-                        <div class="col-sm-6 wow fadeIn" data-wow-delay="0.1s">
-                            <div class="d-flex align-items-center mb-3">
-                                <i class="fa fa-check fa-2x text-primary flex-shrink-0 me-3"></i>
-                                <h6 class="mb-0">DOCUMENTS À PRESENTER</h6>
-
-                            </div>
-                            <ul class="breadcrumb-item fs-5 text-dark">
-                                <li>un Passport valide</li>
-                                <li>un Rélevé bancaire</li>
-                                <li>les bulletins scolaire</li>
-                                <li>le diplome d'etatt</li>
-
-
-
-
-                                </ulclass="breadcrumb-item>
-                        </div>
-                        
-
-
-                    </div>
-                </div>
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
-                    <div class="position-relative overflow-hidden ps-5 pt-5 h-100" style="min-height: 400px;">
-                        <img class="position-absolute w-100 h-100" src="img/chypre.jpg" alt="" style="object-fit: cover;">
-                        <div class="position-absolute top-0 start-0 bg-white pe-3 pb-3" style="width: 100px; height: 100px;">
-                            <div class="d-flex flex-column justify-content-center text-center bg-primary h-100 p-3">
-                                <h1 class="text-white"></h1>
-                                <h2 class="text-white"></h2>
-                                <h5 class="text-white mb-0"></h5>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Features End -->
-    <!-- Service Start -->
-    <div class="container-xxl py-5">
-        <div class="container">
-            <div class="row g-3 align-items-end mb-2">
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
-                    <div class="border-start border-5 border-primary ps-4">
-
-                    </div>
-                </div>
-                <div class="col-lg-6 text-lg-end wow fadeInUp" data-wow-delay="0.3s">
-                    <a class="btn btn-primary py-3 px-5" href="https://wa.me/13123400980?text=Bonjour%20j'aimerais%20me%20renseigner%20sur%20les%20services%20de%20l'agence%20Light%20Of%20the%20world">SUBCRIRE MAINTENANT</a>
-                </div>
-                <div class="col-lg-20 text-lg-end wow fadeInUp" data-wow-delay="0.2s">
-                    <a class="btn btn-primary py-3 px-5" href="https://wa.me/13123400980?text=Bonjour%20j'aimerais%20me%20renseigner%20sur%20les%20services%20de%20l'agence%20Light%20Of%20the%20world">ENTRER EN CONTACT AVEC UN CONSEILLER</a>
-                </div>
-
-            </div>
-
-        </div>
-    </div>
-    </div>
-    </div>
-    <!-- Service End -->
-    <!-- Testimonial Start -->
-    <div class="container-xxl py-5">
-        <div class="container">
-            <div class="row g-5">
-                <div class="col-lg-5 wow fadeInUp" data-wow-delay="0.1s">
-                    <div class="border-start border-5 border-primary ps-4 mb-5">
-
-                        <h1 class="display-6 mb-0">TEMOIGNAGE</h1>
-                    </div>
-                    <p class="mb-4">N'hesitez pas à nous laisser vos avis et suggestion afin de toujours nous ameliorer </p>
-                    <div class="row g-4">
-                        <div class="col-sm-6">
-                            <div class="d-flex align-items-center mb-2">
-                                <i class="fa fa-users fa-2x text-primary flex-shrink-0"></i>
-                                <h1 class="ms-3 mb-0">+923</h1>
-                            </div>
-                            <h5 class="mb-0">Clients Satisfaits</h5>
-                        </div>
-                        <div class="col-sm-6">
-                            <div class="d-flex align-items-center mb-2">
-                                <i class="fa fa-check fa-2x text-primary flex-shrink-0"></i>
-                                <h1 class="ms-3 mb-0">+56</h1>
-                            </div>
-                            <h5 class="mb-0">Visas Approuvés en 2023</h5>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-7 wow fadeInUp" data-wow-delay="0.5s">
-                    <div class="owl-carousel testimonial-carousel">
-                        <div class="testimonial-item">
-                            <img class="img-fluid mb-4" src="img/tem1.jpg" alt="">
-                            <p class="fs-5">JE SUIS EXTRÊMEMENT SATISFAIT DES SERVICES FOURNIS ,VOTRE ÉQUIPE A SU ORGANISER UN VOYAGE EXCEPTIONNEL POUR MOI  EN PRENANT SOIN DE TOUS LES DÉTAILS, DES RÉSERVATIONS D'HÔTEL AUX VISITES GUIDÉES. GRÂCE À VOUS, NOUS AVONS VÉCU DES MOMENTS INOUBLIABLES</p>
-                            <div class="bg-primary mb-3" style="width: 60px; height: 5px"></div>
-                            <h5>Jonas Katende</h5>
-                            <span>Étudiant</span>
-                        </div>
-                        <div class="testimonial-item">
-                            <img class="img-fluid mb-4" src="img/tem2.jpg" alt="">
-                            <p class="fs-5">JE RECOMMANDE VIVEMENT VOTRE AGENCE DE VOYAGE À TOUS CEUX QUI RECHERCHENT UNE EXPÉRIENCE DE VOYAGE SANS SOUCI. LES HÉBERGEMENTS CHOISIS ÉTAIENT DE GRANDE QUALITÉ ET LES ACTIVITÉS PROPOSÉES ONT RÉPONDU À TOUTES NOS ATTENTES. MERCI POUR CE VOYAGE MÉMORABLE!"</p>
-                            <div class="bg-primary mb-3" style="width: 60px; height: 5px"></div>
-                            <h5>Cissé Nawej</h5>
-                            <span>Étudiant</span>
-                        </div>
-                        <div class="testimonial-item">
-                            <img class="img-fluid mb-4" src="img/tem4.jpg" alt="">
-                            <p class="fs-5">POUR MOI , CONTINUER MES ÉTUDES AUX USA ÉTAIT REVE IMPOSSIBLE, J’AI À ESSAYER PLUSIEURS FOIS D’OBTENIR MON VISA VIA D’AUTRES AGENCE, MAIS C’ÉTAIT DE TENTATIVE VEINE, JUSQU’À CE QUE JE TROUVE LIGTH OF THE WORLD QUI M’AS PERMIS D’ÉTUDIER AUJOURD’HUI AUX USA.</p>
-                            <div class="bg-primary mb-3" style="width: 60px; height: 5px"></div>
-                            <h5>Miguel Ntambwe</h5>
-                            <span>Étudiant</span>
-                        </div>
-                        <div class="testimonial-item">
-                            <img class="img-fluid mb-4" src="img/tem3.jpg" alt="">
-                            <p class="fs-5">JE TIENS À REMERCIER CHALEUREUSEMENT VOTRE AGENCE DE VOYAGE POUR L'ORGANISATION PARFAITE DE MON VOYAGE D'AFFAIRES. VOTRE ÉQUIPE A PRIS EN CHARGE TOUTES LES RÉSERVATIONS, LES TRANSFERTS ET LES ARRANGEMENTS LOGISTIQUES, CE QUI M'A PERMIS DE ME CONCENTRER SUR MON TRAVAIL EN TOUTE TRANQUILLITÉ</p>
-                            <div class="bg-primary mb-3" style="width: 60px; height: 5px"></div>
-                            <h5>Justin Yumba</h5>
-                            <span>Commerçant</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Testimonial End -->
-    <!-- Appointment Start -->
-    <div class="container-fluid appointment my-5 py-5 wow fadeIn" data-wow-delay="0.1s">
-        <div class="container py-5">
-            <div class="row g-5">
-                <div class="col-lg-5 col-md-6 wow fadeIn" data-wow-delay="0.3s">
-                    <div class="border-start border-5 border-primary ps-4 mb-5">
-                        <h6 class="text-white text-uppercase mb-2"></h6>
-                        <h1 class="display-6 text-white mb-0">SUPPORT - AIDE - SUGGESTION</h1>
-                    </div>
-                    <p class="text-white mb-0"></p>
-                </div>
-                <div class="col-lg-7 col-md-6 wow fadeIn" data-wow-delay="0.5s">
-                    <form>
-                        <div class="row g-3">
-                            <div class="col-sm-6">
-                                <div class="form-floating">
-                                    <input type="text" class="form-control bg-dark border-0" id="gname" placeholder="Gurdian Name">
-                                    <label for="gname">Votre Nom</label>
-                                </div>
-                            </div>
-                            <div class="col-sm-6">
-                                <div class="form-floating">
-                                    <input type="email" class="form-control bg-dark border-0" id="gmail" placeholder="Gurdian Email">
-                                    <label for="gmail">Votre Email</label>
-                                </div>
-                            </div>
-                            <div class="col-sm-6">
-                                <div class="form-floating">
-                                    <input type="text" class="form-control bg-dark border-0" id="cname" placeholder="Child Name">
-                                    <label for="cname">Numero de Tel</label>
-                                </div>
-                            </div>
-                            <div class="col-sm-6">
-                                <div class="form-floating">
-                                    <input type="text" class="form-control bg-dark border-0" id="cage" placeholder="Child Age">
-                                    <label for="cage">Service</label>
-                                </div>
-                            </div>
-                            <div class="col-12">
-                                <div class="form-floating">
-                                    <textarea class="form-control bg-dark border-0" placeholder="Leave a message here" id="message" style="height: 100px"></textarea>
-                                    <label for="message">Message</label>
-                                </div>
-                            </div>
-                            <div class="col-12">
-                                <button class="btn btn-primary w-100 py-3" type="submit">Envoyer</button>
-                            </div>
-                        </div>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Appointment End -->
-    <!-- Footer Start -->
-    <div class="container-fluid bg-dark footer mt-5 pt-5 wow fadeIn" data-wow-delay="0.1s">
-        <div class="container py-5">
-            <div class="row g-5">
-                <div class="col-lg-3 col-md-6">
-                    <h1 class="text-white mb-4"><i <i class="fa fa-plane" aria-hidden="true"></i></i>LW <font color="#ffae00">AGENCY</font></h1>
-                    <p>Visitez nos reseaux sociaux pour en savoir plus</p>
-                    <div class="d-flex pt-2">
-                        <a class="btn btn-square btn-outline-primary me-1" href=""><i class="fab fa-twitter"></i></a>
-                        <a class="btn btn-square btn-outline-primary me-1" href="https://mobile.facebook.com/profile.php?id=100076181744476&refsrc=deprecated&_rdr"><i class="fab fa-facebook-f"></i></a>
-                        <a class="btn btn-square btn-outline-primary me-1" href="https://www.instagram.com/lightoftheworldagency/"><i class="fab fa-instagram"></i></a>
-                        <a class="btn btn-square btn-outline-primary me-0" href="https://wa.me/13123400980?text=Bonjour%20j'aimerais%20me%20renseigner%20sur%20les%20services%20de%20l'agence%20Light%20Of%20the%20world"><i class="fab fa-whatsapp"></i></a>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6">
-                    <h4 class="text-light mb-4">Adresse</h4>
-                    <p><i class="fa fa-map-marker-alt me-3"></i>23 Lubumbashi Av.De la révolution, coin du 30 Juin, </p>
-
-                    <p><i class="fa fa-envelope me-3"></i>info@example.com</p>
-                </div>
-                <div class="col-lg-3 col-md-6">
-                    <h4 class="text-light mb-4"> Contactez Nous</h4>
-                    <a class="btn btn-link" href="https://wa.me/14356911209?text=Bonjour%20j'aimerais%20me%20renseigner%20sur%20les%20services%20de%20l'agence%20Light%20Of%20the%20world">+1 435 691 1209</a>
-                    <a class="btn btn-link" href="https://wa.me/13123400980?text=Bonjour%20j'aimerais%20me%20renseigner%20sur%20les%20services%20de%20l'agence%20Light%20Of%20the%20world">+1 312 340 0980</a>
-                    <a class="btn btn-link" href="https://wa.me/905338725098?text=Bonjour%20j'aimerais%20me%20renseigner%20sur%20les%20services%20de%20l'agence%20Light%20Of%20the%20world">+90 533 872 5098</a>
-                    <a class="btn btn-link" href="https://wa.me/243861115846?text=Bonjour%20j'aimerais%20me%20renseigner%20sur%20les%20services%20de%20l'agence%20Light%20Of%20the%20world">+243 851 115 646</a>
-
-                </div>
-                <div class="col-lg-3 col-md-6">
-                    <h4 class="text-light mb-4">Newsletter</h4>
-                    <p>Enregistrez-vous a nos Newsletter pour ne manquer rien de nos futur offres et promotions</p>
-                    <div class="position-relative mx-auto" style="max-width: 400px;">
-                        <input class="form-control bg-transparent w-100 py-3 ps-4 pe-5" type="text" placeholder="Votre email">
-                        <button type="button" class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2">SignUp</button>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="container-fluid copyright">
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
-                        &copy; <a href="#">GROUP LIGTH OF THE WORLD</a>, All Right Reserved.
-                    </div>
-                    <div class="col-md-6 text-center text-md-end">
-                        <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
-                        Designed By <a href="https://wa.me/243851115846?text=Bonjour%20j'aimerais%20me%20renseigner%20sur%20les%20services%20de%20l'agence%20Light%20Of%20the%20world">Mt Nesvick</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Footer End -->
-    <!-- Back to Top -->
-    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
-
-
-    <!-- JavaScript Libraries -->
-    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="lib/wow/wow.min.js"></script>
-    <script src="lib/easing/easing.min.js"></script>
-    <script src="lib/waypoints/waypoints.min.js"></script>
-    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
-
-    <!-- Template Javascript -->
-    <script src="js/main.js"></script>
+   </div>
+   <div><h4>Destinations</h4><ul><li><a href="USA.HTML">Étudier aux États-Unis</a></li><li><a href="canada.html">Étudier au Canada</a></li><li><a href="chypre.html">Étudier à Chypre</a></li></ul></div>
+   <div><h4>L’agence</h4><ul><li><a href="service.html">Nos services</a></li><li><a href="about.html">Qui sommes-nous</a></li><li><a href="index.html#questions">Questions fréquentes</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+   <div><h4>Nous trouver</h4><ul><li>23, avenue de la Révolution, coin du 30 Juin, Lubumbashi</li><li><a href="tel:+243851115646">+243 851 115 646</a></li><li>Du lundi au samedi, de 9 h à 17 h</li></ul></div>
+  </div>
+  <div class="bas"><span>© <span data-annee>2026</span> Light of the World Travel Agency. Tous droits réservés.</span><span>Site conçu par Mt Nesvick</span></div>
+ </div>
+</footer>
+<a class="flottant" href="https://wa.me/13123400980?text=Bonjour%20Light%20of%20the%20World%2C%20j%E2%80%99aimerais%20parler%20de%20mon%20projet%20d%E2%80%99%C3%A9tudes%20%C3%A0%20l%E2%80%99%C3%A9tranger." target="_blank" rel="noopener" aria-label="Écrire sur WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.6-4.3a8.5 8.5 0 1 1 15.4-4.6z"/><path d="M9 8.6c.2-.5.5-.6.8-.6h.6c.2 0 .4.1.5.4l.7 1.7c.1.3 0 .5-.1.7l-.5.6c-.1.2-.2.4 0 .6.4.8 1.6 2 2.5 2.4.2.1.4.1.6-.1l.6-.7c.2-.2.4-.2.6-.1l1.6.8c.3.1.4.3.4.5 0 .6-.3 1.4-.9 1.7-.7.4-1.6.5-3.3-.2-2-.9-3.5-2.6-4.1-3.8-.6-1.2-.4-2.3 0-2.8z"/></svg></a>
+<script src="js/site.js" defer></script>
 </body>
-
 </html>
