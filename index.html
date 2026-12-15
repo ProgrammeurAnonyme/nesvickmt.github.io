@@ -40,44 +40,36 @@
 <main id="contenu">
 
 <section class="hero">
- <div class="hero-fond"><img src="img/photos/hero.jpg" alt="Une étudiante de Lubumbashi, passeport et dossier en main" fetchpriority="high"></div>
+ <div class="hero-soleil"></div>
  <div class="wrap">
-  <div class="hero-texte">
+  <div>
    <span class="surtitre entree">Agence de voyages · Lubumbashi</span>
    <h1 class="entree" style="--d:.1s">Voyager à l’étranger <span class="ambre">en toute sérénité.</span></h1>
    <p class="intro entree" style="--d:.2s">Nous accompagnons les étudiants de la RDC de la première idée jusqu’à l’arrivée sur le campus : choix de l’université, dossier de visa, préparation à l’entretien et accueil sur place.</p>
-   <div class="actions entree" style="--d:.3s"><a class="btn btn-ambre" href="https://wa.me/13123400980?text=Bonjour%20Light%20of%20the%20World%2C%20j%E2%80%99aimerais%20parler%20de%20mon%20projet%20d%E2%80%99%C3%A9tudes%20%C3%A0%20l%E2%80%99%C3%A9tranger." target="_blank" rel="noopener">Parler à un conseiller <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-ligne" href="#globe-section">Voir les destinations</a></div>
+   <div class="actions entree" style="--d:.3s"><a class="btn btn-ambre" href="https://wa.me/13123400980?text=Bonjour%20Light%20of%20the%20World%2C%20j%E2%80%99aimerais%20parler%20de%20mon%20projet%20d%E2%80%99%C3%A9tudes%20%C3%A0%20l%E2%80%99%C3%A9tranger." target="_blank" rel="noopener">Parler à un conseiller <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-ligne" href="#destinations">Voir les destinations</a></div>
    <div class="preuves entree" style="--d:.45s"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg> Bureau à Lubumbashi</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg> Feuille de route remise au 1er échange</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 13.5L3 11l1.5-1.5 8 1 4.2-4.2a2 2 0 0 1 2.8 2.8L15.3 13.3l1 8L14.8 22.8l-2.5-7.5-3.3 3.3.3 2.4-1.3 1.3-1.4-3.2L3.4 17.7l1.3-1.3 2.4.3 3.4-3.2z"/></svg> Accueil à l’arrivée</span></div>
+  </div>
+  <div class="globe-zone entree" style="--d:.2s">
+   <canvas id="globe" data-lieux='[{"id": "usa", "nom": "États-Unis", "lat": 38.9, "lon": -77.0, "dy": 34}, {"id": "canada", "nom": "Canada", "lat": 45.4, "lon": -75.7, "dy": -28}, {"id": "chypre", "nom": "Chypre", "lat": 35.17, "lon": 33.36, "dy": -28}]' aria-label="Globe interactif montrant les trajets de Lubumbashi vers les États-Unis, le Canada et Chypre" role="img"></canvas>
+   <p class="globe-aide">Faites tourner le globe ou choisissez une destination</p>
+   <div class="choix"><button type="button" data-lieu="usa" aria-pressed="false">États-Unis</button><button type="button" data-lieu="canada" aria-pressed="false">Canada</button><button type="button" data-lieu="chypre" aria-pressed="false">Chypre</button></div>
+   <div class="globe-fiche" id="fiche-usa" hidden><b>États-Unis</b><a class="btn btn-ambre" href="USA.HTML">Voir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><span>4 000 USD · jusqu’à 6 semaines</span></div><div class="globe-fiche" id="fiche-canada" hidden><b>Canada</b><a class="btn btn-ambre" href="canada.html">Voir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><span>3 900 USD · jusqu’à 3 mois</span></div><div class="globe-fiche" id="fiche-chypre" hidden><b>Chypre</b><a class="btn btn-ambre" href="chypre.html">Voir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><span>2 500 USD · jusqu’à 4 semaines</span></div>
   </div>
  </div>
 </section>
 
-<section class="section encre globe-section" id="globe-section"><div class="wrap duo">
- <div class="apparait">
-  <span class="surtitre">Où voulez-vous aller ?</span>
-  <h2>De Lubumbashi au monde entier</h2>
-  <p class="intro">Faites tourner le globe et choisissez une destination : vous verrez le trajet, notre tarif et la durée des démarches.</p>
-  <div class="choix"><button type="button" data-lieu="usa" aria-pressed="false">États-Unis</button><button type="button" data-lieu="canada" aria-pressed="false">Canada</button><button type="button" data-lieu="chypre" aria-pressed="false">Chypre</button></div>
-  <div class="globe-fiche" id="fiche-usa" hidden><b>États-Unis</b><a class="btn btn-ambre" href="USA.HTML">Voir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><span>4 000 USD · jusqu’à 6 semaines</span></div><div class="globe-fiche" id="fiche-canada" hidden><b>Canada</b><a class="btn btn-ambre" href="canada.html">Voir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><span>3 900 USD · jusqu’à 3 mois</span></div><div class="globe-fiche" id="fiche-chypre" hidden><b>Chypre</b><a class="btn btn-ambre" href="chypre.html">Voir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><span>2 500 USD · jusqu’à 4 semaines</span></div>
- </div>
- <div class="globe-zone apparait" style="--d:.15s">
-  <canvas id="globe" data-lieux='[{"id": "usa", "nom": "États-Unis", "lat": 38.9, "lon": -77.0, "dy": 34}, {"id": "canada", "nom": "Canada", "lat": 45.4, "lon": -75.7, "dy": -28}, {"id": "chypre", "nom": "Chypre", "lat": 35.17, "lon": 33.36, "dy": -28}]' aria-label="Globe interactif montrant les trajets de Lubumbashi vers les États-Unis, le Canada et Chypre" role="img"></canvas>
-  <p class="globe-aide">Glissez pour faire tourner le globe</p>
- </div>
-</div></section>
-
 <section class="section" id="destinations"><div class="wrap">
  <div class="tete apparait"><div><span class="surtitre">Nos destinations</span><h2>Trois pays, un même accompagnement</h2><p class="intro">Chaque destination a ses règles, ses délais et son budget. Nous les connaissons pour vous.</p></div><a class="lien" href="service.html">Toutes nos destinations <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
  <div class="grille g3"><a class="destination apparait" style="--d:0.0s" href="USA.HTML" data-relief>
- <div class="photo"><img src="img/photos/usa.jpg" alt="" loading="lazy" width="550" height="400"><span class="badge">États-Unis</span></div>
+ <div class="photo"><img src="img/usa.jpg" alt="" loading="lazy" width="550" height="400"><span class="badge">États-Unis</span></div>
  <div class="corps"><h3>Étudier aux États-Unis</h3><p>Admission dans une université américaine, préparation à l’entretien de l’ambassade et accueil sur place pendant 10 jours.</p>
   <dl><dt>Accompagnement</dt><dd>4 000 USD</dd><dt>Durée maximale</dt><dd>6 semaines</dd></dl>
   <span class="lien">Découvrir les étapes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a><a class="destination apparait" style="--d:0.1s" href="canada.html" data-relief>
- <div class="photo"><img src="img/photos/canada.jpg" alt="" loading="lazy" width="550" height="400"><span class="badge">Canada</span></div>
+ <div class="photo"><img src="img/canada6.jpg" alt="" loading="lazy" width="550" height="400"><span class="badge">Canada</span></div>
  <div class="corps"><h3>Étudier au Canada</h3><p>Inscription dans une université canadienne, dossier de permis d’études et prise d’empreintes à Kinshasa.</p>
   <dl><dt>Accompagnement</dt><dd>3 900 USD</dd><dt>Durée maximale</dt><dd>3 mois</dd></dl>
   <span class="lien">Découvrir les étapes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a><a class="destination apparait" style="--d:0.2s" href="chypre.html" data-relief>
- <div class="photo"><img src="img/photos/chypre.jpg" alt="" loading="lazy" width="550" height="400"><span class="badge">Chypre</span></div>
+ <div class="photo"><img src="img/chypre.jpg" alt="" loading="lazy" width="550" height="400"><span class="badge">Chypre</span></div>
  <div class="corps"><h3>Étudier à Chypre</h3><p>Admission dans une université chypriote, demande de bourse d’études et dossier de visa.</p>
   <dl><dt>Accompagnement</dt><dd>2 500 USD</dd><dt>Durée maximale</dt><dd>4 semaines</dd></dl>
   <span class="lien">Découvrir les étapes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a></div>
@@ -89,7 +81,7 @@
 </div></section>
 
 <section class="section"><div class="wrap duo">
- <div class="photo-cadre apparait"><img src="img/photos/conseil.jpg" alt="Une conseillère relit une feuille de route avec un étudiant" loading="lazy"></div>
+ <div class="photo-cadre apparait"><img src="img/feature1.jpeg" alt="Un conseiller relit un dossier avec un étudiant" loading="lazy"></div>
  <div class="feuille apparait" style="--d:.15s">
   <span class="surtitre">Notre engagement</span>
   <h2>Vous repartez du premier rendez-vous avec votre feuille de route</h2>
